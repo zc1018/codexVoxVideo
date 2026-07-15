@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouMind VOX 分层卡通视频"
+  short_description: "用晓曼原文朗读驱动四层拆图、透明角色与Remotion分层卡通成片"
+  default_prompt: "Use $youmind-vox-video to create a Xiaoman-narrated VOX video with the mandatory four-layer cartoon production method."
